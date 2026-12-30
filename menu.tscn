@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://8vt6epwnasi4"]
+
+[ext_resource type="FontFile" uid="uid://b67u47sbij4yd" path="res://assets/font/Aramis Italic.ttf" id="1_lti8b"]
+
+[node name="main" type="Node2D" unique_id=73159118]
+
+[node name="BG" type="Node2D" parent="." unique_id=1373023617]
+
+[node name="border" type="ColorRect" parent="BG" unique_id=161510767]
+offset_right = 1600.0
+offset_bottom = 900.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect" type="ColorRect" parent="BG" unique_id=1258525922]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 1584.0
+offset_bottom = 884.0
+
+[node name="title" type="Label" parent="." unique_id=488157669]
+offset_left = 469.0
+offset_top = 125.0
+offset_right = 1122.0
+offset_bottom = 202.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_lti8b")
+theme_override_font_sizes/font_size = 58
+text = "Etch-a-sketch--- Game version!"
