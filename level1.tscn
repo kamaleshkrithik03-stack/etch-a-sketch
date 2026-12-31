@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://cjk5rm2uic7nv"]
 
 [ext_resource type="Texture2D" uid="uid://d337p7ik4x1it" path="res://assets/Screenshot 2026-12-31 163115.png" id="1_jwv3a"]
+[ext_resource type="Script" uid="uid://cksgwbh5ek3wq" path="res://knob_a.gd" id="2_dopym"]
+[ext_resource type="Script" uid="uid://irbl3i3v54p4" path="res://knob_b.gd" id="3_ootpb"]
 
 [node name="main" type="Node2D" unique_id=402556830]
 
@@ -30,3 +32,9 @@ color = Color(0.74138474, 0.7413847, 0.74138457, 1)
 [node name="Sprite2D" type="Sprite2D" parent="etch" unique_id=1073993044]
 position = Vector2(766, 222)
 texture = ExtResource("1_jwv3a")
+
+[node name="KnobA" type="Node2D" parent="etch" unique_id=688697768]
+script = ExtResource("2_dopym")
+
+[node name="KnobB" type="Node2D" parent="etch" unique_id=1137057732]
+script = ExtResource("3_ootpb")
