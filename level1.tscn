@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cjk5rm2uic7nv"]
 
-[ext_resource type="Texture2D" uid="uid://d3hrh4jwipsrx" path="res://assets/8580_r_24.png" id="1_jwv3a"]
+[ext_resource type="Texture2D" uid="uid://d337p7ik4x1it" path="res://assets/Screenshot 2026-12-31 163115.png" id="1_jwv3a"]
 
 [node name="main" type="Node2D" unique_id=402556830]
 
@@ -13,7 +13,20 @@ color = Color(0, 0, 0, 1)
 
 [node name="etch" type="Node2D" parent="." unique_id=1262856911]
 
-[node name="Sprite2D" type="Sprite2D" parent="etch" unique_id=2034507966]
-position = Vector2(794, 423.00003)
-scale = Vector2(0.856, 0.71800005)
+[node name="boorder" type="ColorRect" parent="etch" unique_id=1999351827]
+offset_left = 449.0
+offset_top = 194.0
+offset_right = 1069.0
+offset_bottom = 615.0
+color = Color(0.9411765, 0.11764706, 0, 1)
+
+[node name="draw area" type="ColorRect" parent="etch" unique_id=287124085]
+offset_left = 498.0
+offset_top = 248.0
+offset_right = 1025.0
+offset_bottom = 547.0
+color = Color(0.74138474, 0.7413847, 0.74138457, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="etch" unique_id=1073993044]
+position = Vector2(766, 222)
 texture = ExtResource("1_jwv3a")
