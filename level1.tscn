@@ -4,6 +4,18 @@
 [ext_resource type="Script" uid="uid://cksgwbh5ek3wq" path="res://knob_a.gd" id="2_dopym"]
 [ext_resource type="Script" uid="uid://irbl3i3v54p4" path="res://knob_b.gd" id="3_ootpb"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ootpb"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.101960786, 0.8901961, 0.101960786, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
+corner_detail = 5
+
 [node name="main" type="Node2D" unique_id=402556830]
 
 [node name="bg" type="Node2D" parent="." unique_id=1901649135]
@@ -34,7 +46,25 @@ position = Vector2(766, 222)
 texture = ExtResource("1_jwv3a")
 
 [node name="KnobA" type="Node2D" parent="etch" unique_id=688697768]
+position = Vector2(487, 578)
 script = ExtResource("2_dopym")
 
 [node name="KnobB" type="Node2D" parent="etch" unique_id=1137057732]
+position = Vector2(1034, 580)
 script = ExtResource("3_ootpb")
+
+[node name="traceline" type="Line2D" parent="etch" unique_id=908381579]
+width = 4.0
+joint_mode = 2
+
+[node name="zaStylus" type="Node2D" parent="etch" unique_id=1229501490]
+
+[node name="Button" type="Button" parent="." unique_id=1577002538]
+offset_left = 19.0
+offset_top = 19.0
+offset_right = 226.0
+offset_bottom = 68.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_ootpb")
+text = "Shake(clears board/reset)"
