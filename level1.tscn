@@ -1,3 +1,19 @@
 [gd_scene format=3 uid="uid://cjk5rm2uic7nv"]
 
+[ext_resource type="Texture2D" uid="uid://d3hrh4jwipsrx" path="res://assets/8580_r_24.png" id="1_jwv3a"]
+
 [node name="main" type="Node2D" unique_id=402556830]
+
+[node name="bg" type="Node2D" parent="." unique_id=1901649135]
+
+[node name="ColorRect" type="ColorRect" parent="bg" unique_id=44075932]
+offset_right = 1600.0
+offset_bottom = 900.0
+color = Color(0, 0, 0, 1)
+
+[node name="etch" type="Node2D" parent="." unique_id=1262856911]
+
+[node name="Sprite2D" type="Sprite2D" parent="etch" unique_id=2034507966]
+position = Vector2(794, 423.00003)
+scale = Vector2(0.856, 0.71800005)
+texture = ExtResource("1_jwv3a")
