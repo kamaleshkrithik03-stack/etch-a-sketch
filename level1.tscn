@@ -70,3 +70,18 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 22
 theme_override_styles/normal = SubResource("StyleBoxFlat_ootpb")
 text = "Shake(clears board/reset)"
+
+[node name="starvisual" type="Node2D" parent="." unique_id=834192590]
+
+[node name="Polygon2D" type="Polygon2D" parent="starvisual" unique_id=874426557]
+position = Vector2(0, 42)
+polygon = PackedVector2Array(1354, 239, 1320, 339, 1215, 346, 1305, 395, 1267, 494, 1361, 417, 1442, 492, 1426, 398, 1503, 347, 1398, 341)
+
+[node name="Label" type="Label" parent="starvisual" unique_id=1984105708]
+offset_left = 1110.0
+offset_top = 184.0
+offset_right = 1563.0
+offset_bottom = 207.0
+theme_override_font_sizes/font_size = 25
+text = "To scale, draw this(pardon its horrible) 
+in the etch a sketch:"
