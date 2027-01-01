@@ -17,4 +17,9 @@ var cursor_position:= Vector2.ZERO
 func _ready() -> void:
 	_load_star_from_polygon()
 func _load_star_from_polygon() -> void:
-	pass
+	star_offsets.clear()
+	if star_image ==  null or  star_image.polygon.size() < 2:
+		return
+	var poly := star_image.polygon
+	
+	
