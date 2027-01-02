@@ -20,6 +20,15 @@ func _load_star_from_polygon() -> void:
 	star_offsets.clear()
 	if star_image ==  null or  star_image.polygon.size() < 2:
 		return
-	var poly := star_image.polygon
-	
+	var polygon := star_image.polygon
+	var anchor := polygon[0]
+	for p in polygon:
+		star_offsets.append((p - anchor) * star_scale)#well just in case i change the scale
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		if draw_area == null:
+			return
+		var mouse_event := event as InputEventMouseButton
+		var local_click : Vector2= event.position - draw_area.global_position#idk any other name to give it
+		
 	
