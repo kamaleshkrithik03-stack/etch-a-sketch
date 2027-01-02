@@ -28,7 +28,9 @@ func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
 		if draw_area == null:
 			return
+		if has_origin and drawed_points.size() > 1:
+			return
 		var mouse_event := event as InputEventMouseButton
-		var local_click : Vector2= event.position - draw_area.global_position#idk any other name to give it
+		var local_click : Vector2 = mouse_event.position - draw_area.global_position #idk any other name to give it
+		var bounds_of_area := Rect2(Vector2.ZERO, draw_area.size)
 		
-	
